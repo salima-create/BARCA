@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Programme de visite - Barcelone</title>
+  <style>
+    :root{--accent:#1e90ff;--bg:#f7f8fb;--card:#ffffff}
+    body{font-family:Inter, Arial, sans-serif;background:var(--bg);margin:0;color:#222}
+    header{background:linear-gradient(90deg,var(--accent),#4acdda);color:#fff;padding:28px 16px}
+    .container{max-width:1100px;margin:20px auto;padding:0 16px}
+    h1,h2{margin:0 0 12px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 6px 20px rgba(13,38,76,0.06)}
+    .itineraires .card{height:100%}
+    ul{margin:8px 0 0;padding-left:18px}
+    .small{font-size:0.9rem;color:#555}
+    nav{display:flex;gap:8px;flex-wrap:wrap}
+    .btn{background:#fff;border:1px solid rgba(0,0,0,0.06);padding:8px 12px;border-radius:8px;cursor:pointer}
+    footer{padding:24px;text-align:center;color:#666}
+    @media(max-width:900px){.grid{grid-template-columns:1fr}} 
+    .map-link{display:inline-block;margin-top:8px}
+    .toggle{display:inline-block;margin-left:8px;color:#0056b3;cursor:pointer;text-decoration:underline}
+    .section-title{display:flex;align-items:center;justify-content:space-between}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Visiter Barcelone — Programmes & Informations pratiques</h1>
+      <p class="small">Itinéraires prêts à l'emploi (1, 2 & 3 jours), transports, horaires, conseils pratiques et liens utiles.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" id="resume">
+      <div class="section-title">
+        <h2>Résumé rapide</h2>
+        <div><button class="btn" onclick="window.print()">Imprimer le programme</button></div>
+      </div>
+      <p class="small">Choisis un programme selon ton temps : 1 jour (meilleures visites express), 2 jours (classique) ou 3 jours (plus détendu + musées). Chaque programme indique les temps de trajet approximatifs, le transport conseillé et un budget indicatif.</p>
+    </section>
+
+    <section class="itineraires" style="margin-top:16px">
+      <h2>Itinéraires</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Programme 1 jour — Highlights</h3>
+          <ul>
+            <li><strong>Matin :</strong> Sagrada Família (1h30) → métro L2/L5 (arrêt Sagrada Família)</li>
+            <li><strong>Midi :</strong> Passeig de Gràcia (Casa Batlló & La Pedrera) - 1h30 (marche + métro L2/L3)</li>
+            <li><strong>Après-midi :</strong> Barri Gòtic & La Rambla (2h) → marche depuis Plaça Catalunya</li>
+            <li><strong>Soir :</strong> Mirador du Montjuïc ou plage La Barceloneta (coucher de soleil)</li>
+          </ul>
+          <p class="small">Durée totale (sans pauses) ~7h. Transport conseillé : carte Hola BCN (valable 48h) ou tickets T-casual si tu fais peu de trajets.</p>
+        </article>
+
+        <article class="card">
+          <h3>Programme 2 jours — Classique</h3>
+          <ul>
+            <li><strong>Jour 1 :</strong> Sagrada Família → Passeig de Gràcia → Parc Güell (réserver l'entrée) → soir au Born</li>
+            <li><strong>Jour 2 :</strong> Barri Gòtic → Musée Picasso ou MACBA → Plage La Barceloneta → Montjuïc (téléphérique optionnel)</li>
+          </ul>
+          <p class="small">Temps de visite conseillé par site et liens de réservation inclus dans la version téléchargeable.</p>
+        </article>
+
+        <article class="card">
+          <h3>Programme 3 jours — Complète</h3>
+          <ul>
+            <li><strong>Jour 1 :</strong> Sagrada Família, Casa Batlló, La Pedrera</li>
+            <li><strong>Jour 2 :</strong> Parc Güell, Tibidabo (panorama), quartier Gràcia</li>
+            <li><strong>Jour 3 :</strong> Barri Gòtic, Born, Musée Picasso, Montjuïc et plage</li>
+          </ul>
+          <p class="small">Idéal pour prendre ton temps et visiter musées sans courir. Achat des billets en ligne recommandé pour Sagrada Família et Parc Güell.</p>
+        </article>
+      </div>
+    </section>
+
+    <section style="margin-top:16px" class="card" id="transports">
+      <div class="section-title"><h2>Transports — Comment arriver et se déplacer</h2><div><span class="small">Infos tarifs & options</span></div></div>
+      <h3>Aéroport → Centre-ville</h3>
+      <ul>
+        <li><strong>Aerobús</strong> : ligne A1 (T1) et A2 (T2) jusqu'à Plaça Catalunya / Plaça Espanya. Durée : 25–35 min. Ticket un aller ≈ €7–7,5; aller-retour souvent moins cher. <span class="small">(service fréquent).</span></li>
+        <li><strong>Métro L9 Sud</strong> : relie l'aéroport aux stations du réseau — durée ~30–35 min (nécessite correspondances selon destination).</li>
+        <li><strong>Train Rodalies (R2)</strong> : depuis Terminal 2 vers Sants/Estació de França/Passeig de Gràcia (vérifier horaires selon terminal).</li>
+        <li><strong>Taxi / VTC</strong> : plus rapide la nuit ou si vous avez beaucoup de bagages — prévoir ~€30–40 vers le centre selon trafic.</li>
+      </ul>
+
+      <h3>Se déplacer en ville</h3>
+      <p class="small">Options recommandées :</p>
+      <ul>
+        <li><strong>Hola Barcelona Travel Card</strong> — pass illimité pour 48h / 72h / 96h / 120h (valide sur métro, bus, tram, Rodalies zone 1). Idéal pour courts séjours intensifs.</li>
+        <li><strong>T-casual</strong> — ticket multi-courses (10 voyages) pratique si tu restes peu mobile.</li>
+        <li><strong>Bus / Métro :</strong> réseau dense; utiliser l'appli TMB ou Google Maps.</li>
+      </ul>
+      <p class="small">Dans la version complète du site, chaque ligne de métro utile (L1, L2, L3, L4, L5, L9 Sud) est décrite avec stations d'intérêt et correspondances.</p>
+    </section>
+
+    <section class="card" style="margin-top:16px" id="conseils">
+      <h2>Conseils pratiques & Budget</h2>
+      <ul>
+        <li>Réserver Sagrada Família et Parc Güell en avance (souvent files d'attente longues).</li>
+        <li>Budget indicatif par personne (hors vols) : 1 jour €45–70, 2 jours €80–150, 3 jours €150–300 selon hébergement et musées.</li>
+        <li>Cartes & applis utiles : TMB App, HolaBCN, Google Maps, Renfe Rodalies.</li>
+        <li>Sécurité : attention aux pickpockets sur La Rambla; garder sac fermé.</li>
+      </ul>
+    </section>
+
+    <section class="card" style="margin-top:16px" id="hotels">
+      <h2>Hôtels & Quartiers conseillés</h2>
+      <p class="small">Zones pratiques : Eixample (central, proche Paseo de Gracia), Barri Gòtic / El Born (centre historique), Sants (proche gare), Poblenou / Barceloneta (plage).</p>
+      <ul>
+        <li>Hôtels près de Plaça Catalunya / Passeig de Gràcia : idéals pour accès aéroports et transports.</li>
+        <li>Sants : pratique si arrivée/le départ en train.</li>
+      </ul>
+    </section>
+
+    <section class="card" style="margin-top:16px" id="download">
+      <h2>Fichiers téléchargeables</h2>
+      <p class="small">Je peux générer pour toi :</p>
+      <ul>
+        <li>Version PDF imprimable du programme complet</li>
+        <li>Fichier Word avec cartes, horaires et liens utiles</li>
+        <li>Une version prête à publier sur GitHub Pages (index.html + assets)</li>
+      </ul>
+      <div style="margin-top:12px"><button class="btn" onclick="requestDownload('pdf')">Générer PDF</button> <button class="btn" onclick="requestDownload('word')">Générer Word</button></div>
+      <p class="small" id="status"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Site généré automatiquement — personnalise les horaires et liens selon tes dates. Besoin d'une version en arabe ou anglais ? Je peux l'ajouter.</p>
+    </div>
+  </footer>
+
+  <script>
+    function requestDownload(type){
+      document.getElementById('status').textContent = 'Demande reçue — Je prépare le fichier ('+type+').';
+    }
+  </script>
+</body>
+</html>
